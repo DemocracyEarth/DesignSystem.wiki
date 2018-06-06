@@ -1,5 +1,5 @@
 * The purpose of creating a design system is to improve the speed and quality of all design throughout the foundation, however first of all, the design system will be used to support the development of the dapp. 
 * We have a new repository to manage this work @ [GitHub.com/DemocracyEarth/DesignSystem](http://github.com/DemocracyEarth/DesignSystem)
-* Our first project board is [here](https://github.com/DemocracyEarth/DesignSystem/projects/1) where we (myself along with Marik and Agnieszka) have outlined the initial tasks needed to be completed for getting v1 of the design system completed.
+* Our first project board is [here](https://github.com/DemocracyEarth/DesignSystem/projects/1) where we have outlined the initial tasks needed to be completed for getting v1 of the design system completed.
 * An important issue currently in review is [#6 Define the Democracy.Earth Design Principles](https://github.com/DemocracyEarth/DesignSystem/issues/6), so again, please jump in and offer feedback.
 * Important progress was also made in [#3 Create and document all components, groups, and templates in Figma](https://github.com/DemocracyEarth/DesignSystem/issues/3) and a video that describes our progress most aptly as a result can be viewed [here](https://drive.google.com/file/d/1CCidEAgr06TWB6bIRyRoZiI_aGErHNdA/view). 
